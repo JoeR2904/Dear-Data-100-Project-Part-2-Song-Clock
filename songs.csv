@@ -1,0 +1,110 @@
+ID,Date,Time,Song,Genre,Activity,Mood
+1,31st Oct,Afternoon,On My Way,Hip/Hop,Video Games,Relaxed
+2,31st Oct,Afternoon,C U Girl,R&B,Video Games,Happy
+3,31st Oct,Afternoon,Boredom,Alternative R&B,Video Games,Excited
+4,31st Oct,Evening,III. Telegraph Ave.,"Hip/Hop, R&B",Driving,Calm
+5,31st Oct,Evening,I. Flight of the Navigator,R&B,Driving,Calm
+6,31st Oct,Evening,FIND YOUR WINGS,Jazzy,Gym,Happy
+7,31st Oct,Evening,Is there somone else,Contemporary R&B,Gym,Energised
+8,31st Oct,Evening,The morning,Alternative R&B,Gym,Energised
+9,31st Oct,Night,C U Girl,R&B,Walking,Upbeat
+10,1st Nov,Afternoon,Wave Paths,Surf Rock,Video Games,Relaxed
+11,1st Nov,Afternoon,Cannock Chase,Vocal,Video Games,Relaxed
+12,1st Nov,Afternoon,Soul Arch,Trance,Video Games,Calm
+13,1st Nov,Afternoon,Crystal Cylinders,EDM,Video Games,Calm
+14,1st Nov,Evening,ALL MINE,"R&B, Soul",Driving,Excited
+15,1st Nov,Evening,Earrings,Alternative,Driving,Excited
+16,1st Nov,Evening,the feeling,Acoustic ballad,Driving,Excited
+17,1st Nov,Evening,Provider,Hip/Hop,Walking,Excited
+18,1st Nov,Evening,Awkward,Alternative Hip/Hop,Walking,Happy
+19,1st Nov,Night,Looks,Neo-Soul,Driving,Upbeat
+20,2nd Nov,Morning,Location,Cloud Rap,Train,Buoyant
+21,2nd Nov,Morning,I Think I Should,R&B,Train,Buoyant
+22,2nd Nov,Morning,West Savannah,"Hip/Hop, Rap, R&B",Train,Buoyant
+23,2nd Nov,Morning,On My Way,"Hip/Hop, Pop",Walking,Upbeat
+24,2nd Nov,Morning,Earrings,Alternative,Walking,Happy
+25,2nd Nov,Morning,She,Hip/Hop,Walking,Upbeat
+26,2nd Nov,Morning,Doom,Alternative R&B,Bus,Upbeat
+27,2nd Nov,Morning,Fine Whine,"Hip/Hop, Rap",Bus,Upbeat
+28,2nd Nov,Morning,Mr. Rager,Alternative Hip/Hop,Bus,Calm
+29,2nd Nov,Morning,On My Way,"Hip/Hop, Pop",Walking,Very Upbeat
+30,2nd Nov,Morning,Rollin,Nu-Disco,Walking,Very Upbeat
+31,3rd Nov,Afternoon,C U Girl,R&B,Walking,Upbeat
+32,3rd Nov,Afternoon,Me and Your Mama,"R&B, Soul",Walking,Upbeat
+33,3rd Nov,Afternoon,DHL,Alternative R&B,Walking,Upbeat
+34,3rd Nov,Afternoon,Heartless,Hip/Hop,Walking,Upbeat
+35,3rd Nov,Afternoon,That’s What I Like,R&B,Walking,Upbeat
+36,3rd Nov,Afternoon,PUNK ROCKY,Hip/Hop,Walking,Upbeat
+37,3rd Nov,Afternoon,FIND YOUR WINGS,Jazzy,Walking,Relaxed
+38,3rd Nov,Afternoon,20 Min,Hip/Hop,Train,Relaxed
+39,3rd Nov,Evening,the BLACK seminole.,Hip/Hop,Train,Relaxed
+40,3rd Nov,Evening,Lost and Found Freestyle 2019,Hip/Hop,Train,Relaxed
+41,3rd Nov,Evening,Language,R&B,Train,Relaxed
+42,3rd Nov,Evening,End,Hip/Hop,Train,Relaxed
+43,3rd Nov,Night,Houston Old Head,Hip/Hop,Video Games,Happy
+44,3rd Nov,Night,oh yeah?,Hip/Hop,Video Games,Happy
+45,3rd Nov,Night,Fashion Killa,Hip/Hop,Video Games,Happy
+46,3rd Nov,Night,Demons,Hip/Hop,Video Games,Happy
+47,3rd Nov,Night,Frontin,R&B,Video Games,Happy
+48,3rd Nov,Night,West Savannah,"Hip/Hop, Rap, R&B",Video Games,Happy
+49,3rd Nov,Night,ALL MINE,"R&B, Soul",Video Games,Upbeat
+50,3rd Nov,Night,An Eater,Alternative,Video Games,Upbeat
+51,3rd Nov,Night,"GONE, GONE / THANK YOU",Alternative Hip/Hop,Video Games,Upbeat
+52,3rd Nov,Night,Mr. Rager,Alternative Hip/Hop,Video Games,Upbeat
+53,4th Nov,Evening,LVL,Cloud Rap,Gym,Energised
+54,4th Nov,Evening,"GONE, GONE / THANK YOU",Alternative Hip/Hop,Gym,Energised
+55,4th Nov,Evening,Helmet,Alternative R&B,Gym,Energised
+56,4th Nov,Evening,Frat Rules,Hip/Hop,Gym,Energised
+57,5th Nov,Afternoon,Yonkers,Hip/Hop,Train,Calm
+58,5th Nov,Afternoon,Jukebox Joints,Hip/Hop,Train,Calm
+59,5th Nov,Afternoon,Treasure In The Hills,Alternative R&B,Train,Calm
+60,5th Nov,Afternoon,48,Hip/Hop,Train,Calm
+61,5th Nov,Afternoon,Thought I Was Dead,Hip/Hop,Train,Calm
+62,5th Nov,Afternoon,C U Girl,R&B,Train,Calm
+63,5th Nov,Afternoon,Stargirl Interlude,R&B,Train,Calm
+64,5th Nov,Afternoon,nice shoes / in your world,Alternative,Train,Upbeat
+65,5th Nov,Afternoon,Frontin,R&B,Train,Upbeat
+66,5th Nov,Afternoon,Dark Red,Alternative R&B,Walking,Upbeat
+67,5th Nov,Afternoon,Cry For Me,R&B,Walking,Upbeat
+68,5th Nov,Afternoon,nutcase,Alternative,Walking,Upbeat
+69,5th Nov,Afternoon,Leaf,Alternative R&B,Walking,Upbeat
+70,5th Nov,Afternoon,PUNK ROCKY,Hip/Hop,Walking,Upbeat
+71,5th Nov,Afternoon,Rollin,Nu-Disco,Walking,Upbeat
+72,5th Nov,Afternoon,BLOW MY LOAD,Alternative Hip/Hop,Walking,Calm
+73,5th Nov,Afternoon,ALL MINE,"R&B, Soul",Walking,Calm
+74,5th Nov,Afternoon,Helmet,Alternative R&B,Walking,Calm
+75,5th Nov,Evening,Location,Cloud Rap,Gym,Energised
+76,5th Nov,Evening,An Eater,Alternative,Gym,Energised
+77,5th Nov,Evening,Die For You,R&B,Gym,Energised
+78,5th Nov,Evening,Excuse Me,Hip/Hop,Gym,Energised
+79,5th Nov,Evening,I Feel It Coming,R&B,Gym,Energised
+80,5th Nov,Evening,SAFARI,Hip/Hop,Gym,Energised
+81,5th Nov,Night,I Wonder,Hip/Hop,Video Games,Relaxed
+82,5th Nov,Night,Stargirl Interlude,R&B,Video Games,Relaxed
+83,5th Nov,Night,20 Min,Hip/Hop,Video Games,Relaxed
+84,5th Nov,Night,Helmet,Alternative R&B,Video Games,Relaxed
+85,5th Nov,Night,Dent Jusay,Alternative R&B,Video Games,Relaxed
+86,5th Nov,Night,Ryd,Alternative R&B,Video Games,Relaxed
+87,5th Nov,Night,Good Days,R&B,Video Games,Relaxed
+88,5th Nov,Night,Les,Hip/Hop,Video Games,Upbeat
+89,5th Nov,Night,Suit & Tie,R&B,Video Games,Upbeat
+90,6th Nov,Afternoon,Babydoll,Alternative,Walking,Calm
+91,6th Nov,Afternoon,20 Min,Hip/Hop,Walking,Calm
+92,6th Nov,Afternoon,Ryd,Alternative R&B,Walking,Calm
+93,6th Nov,Afternoon,Dark Red,Alternative R&B,Walking,Calm
+94,6th Nov,Afternoon,Leaf,Alternative R&B,Walking,Upbeat
+95,6th Nov,Afternoon,FIND YOUR WINGS,Jazzy,Walking,Relaxed
+96,6th Nov,Afternoon,Frontin,R&B,Walking,Upbeat
+97,6th Nov,Afternoon,Your Teeth In My Neck,Alternative,Walking,Upbeat
+98,6th Nov,Afternoon,PUNK ROCKY,Hip/Hop,Walking,Upbeat
+99,6th Nov,Afternoon,Boredom,Alternative R&B,Train,Relaxed
+100,6th Nov,Afternoon,Sunshine,Alternative,Train,Relaxed
+101,6th Nov,Evening,Save Your Tears,"Electronic, Synth-pop",Gym,Energised
+102,6th Nov,Evening,WE SAW THE SUN!,Alternative Hip/Hop,Gym,Upbeat
+103,6th Nov,Evening,Thought I Was Dead,Hip/Hop,Gym,Energised
+104,6th Nov,Evening,Wave Paths,Surf Rock,Gym,Calm
+105,6th Nov,Evening,Die For You,R&B,Gym,Energised
+106,6th Nov,Evening,One Of The Girls,R&B,Gym,Energised
+107,6th Nov,Evening,The Abyss,R&B,Gym,Energised
+108,6th Nov,Evening,Stargirl Interlude,R&B,Gym,Energised
+109,6th Nov,Evening,Wicked Games,Alternative R&B,Gym,Energised
